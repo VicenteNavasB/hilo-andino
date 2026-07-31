@@ -1,0 +1,8 @@
+# Auditoría de riesgo del modelo financiero
+
+| Hallazgo | Estado | Justificación |
+|---|---|---|
+| La tasa de crédito bancario (9.8%), el precio FOB de exportación ($55/unidad), la tasa libre de riesgo (4.5%), el beta sectorial (1.05) y el múltiplo EV/EBITDA (6.0x) fueron ingresados inicialmente como supuestos razonables, sin verificación | Corregido | Se buscaron fuentes reales (Banco Central del Ecuador, Revista Gestión/BCE, Investing.com, Damodaran/NYU Stern) y se actualizaron los cinco valores. El precio de exportación se ajustó a la baja ($48/unidad) al no encontrarse una cotización exacta para un producto de nicho; el múltiplo y el beta subieron considerablemente (a 10.30x y 0.94) al usar los datos reales del sector Apparel, más altos que el supuesto inicial. |
+| El precio FOB de exportación no tiene una cotización exacta para un producto de moda sostenible de nicho | Aceptado con nota | Se aproximó a partir del valor FOB promedio del sector textil ecuatoriano (BCE, vía Revista Gestión), con una prima conservadora, y se declaró explícitamente como estimación parcial en el informe y el diccionario de datos. |
+| La sensibilidad cambiaria se modela como un multiplicador simple sobre el ingreso de exportación | Aceptado con nota | Es una simplificación declarada, no un modelo de cobertura financiera formal; suficiente para el alcance académico del proyecto. |
+| Función de cálculo de TIR (Newton-Raphson) | Corregido preventivamente | Se detectó en un proyecto hermano de este mismo trabajo que el método de Newton-Raphson podía divergir con flujos de caja de varios años negativos. Se aplicó preventivamente el método más robusto (raíces de polinomio) en los tres proyectos del grupo, incluido este. |

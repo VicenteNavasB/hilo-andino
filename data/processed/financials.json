@@ -1,0 +1,369 @@
+{
+  "meta": {
+    "proyecto": "Hilo Andino",
+    "inspirado_en": "Industria textil ecuatoriana e iniciativas de comercio directo con artesanos (referencia sectorial: manufactura textil de exportación)",
+    "nota": "Emprendimiento FICTICIO creado con fines académicos. Parámetros de mercado (tasas de crédito, precios de exportación, beta sectorial) son supuestos editables; deben contrastarse con fuentes reales (BCE, INEC, Pro Ecuador) antes de citarse como definitivos.",
+    "fecha_actualizacion": "2026-07-21"
+  },
+  "supuestos": {
+    "moneda": "USD",
+    "horizonte_anios": 5,
+    "inversion_inicial": {
+      "maquinaria_textil_semindustrial": 50000,
+      "certificacion_organica_comercio_justo": 7000,
+      "showroom_y_marca_exportadora": 8000,
+      "capital_de_trabajo_inicial": 15000
+    },
+    "ingresos": {
+      "venta_nacional_artesanal": {
+        "anio1_unidades": 2500,
+        "crecimiento_anual": 0.1,
+        "precio_unidad": 35
+      },
+      "exportacion": {
+        "anio1_unidades": 800,
+        "crecimiento_anual": 0.2,
+        "precio_fob_unidad": 48
+      }
+    },
+    "costos": {
+      "costos_variables_pct_ingresos": 0.48,
+      "costos_fijos_anuales": 32000,
+      "crecimiento_costos_fijos": 0.05
+    },
+    "capital_de_trabajo_pct_ingresos_incremental": 0.09,
+    "depreciacion_anual": 7000,
+    "valor_residual_activos": 12000,
+    "impuesto_renta": 0.25,
+    "financiamiento": {
+      "opcion_a_credito_bancario": {
+        "monto": 55000,
+        "tasa_nominal_anual": 0.0934,
+        "plazo_anios": 5
+      },
+      "opcion_b_capital_propio": {
+        "monto": 80000,
+        "tasa_nominal_anual": 0.0,
+        "plazo_anios": 0
+      },
+      "opcion_c_mixta": {
+        "deuda": 35000,
+        "tasa_nominal_anual": 0.098,
+        "plazo_anios": 5,
+        "capital_propio": 45000
+      }
+    },
+    "costo_patrimonio_capm": {
+      "tasa_libre_riesgo": 0.043,
+      "beta_sector_textil_moda": 0.94,
+      "prima_mercado": 0.065
+    },
+    "multiplos_comparables_ev_ebitda": 10.3,
+    "tasa_descuento_valor_terminal_g": 0.03,
+    "riesgo_cambiario": {
+      "pct_ingresos_expuesto_exportacion": null
+    }
+  },
+  "flujo_de_ingresos": [
+    {
+      "anio": 1,
+      "venta_nacional": 87500.0,
+      "exportacion": 38400.0,
+      "total": 125900.0,
+      "pct_exportacion": 0.305
+    },
+    {
+      "anio": 2,
+      "venta_nacional": 96250.0,
+      "exportacion": 46080.0,
+      "total": 142330.0,
+      "pct_exportacion": 0.3238
+    },
+    {
+      "anio": 3,
+      "venta_nacional": 105875.0,
+      "exportacion": 55296.0,
+      "total": 161171.0,
+      "pct_exportacion": 0.3431
+    },
+    {
+      "anio": 4,
+      "venta_nacional": 116462.5,
+      "exportacion": 66355.2,
+      "total": 182817.7,
+      "pct_exportacion": 0.363
+    },
+    {
+      "anio": 5,
+      "venta_nacional": 128108.75,
+      "exportacion": 79626.24,
+      "total": 207734.99,
+      "pct_exportacion": 0.3833
+    }
+  ],
+  "flujo_de_caja_libre": [
+    {
+      "anio": 1,
+      "ingresos": 125900.0,
+      "costos_variables": 60432.0,
+      "costos_fijos": 32000.0,
+      "ebitda": 33468.0,
+      "depreciacion": 7000,
+      "ebit": 26468.0,
+      "impuestos": 6617.0,
+      "utilidad_neta": 19851.0,
+      "variacion_capital_trabajo": 11331.0,
+      "flujo_caja_libre": 15520.0
+    },
+    {
+      "anio": 2,
+      "ingresos": 142330.0,
+      "costos_variables": 68318.4,
+      "costos_fijos": 33600.0,
+      "ebitda": 40411.6,
+      "depreciacion": 7000,
+      "ebit": 33411.6,
+      "impuestos": 8352.9,
+      "utilidad_neta": 25058.7,
+      "variacion_capital_trabajo": 1478.7,
+      "flujo_caja_libre": 30580.0
+    },
+    {
+      "anio": 3,
+      "ingresos": 161171.0,
+      "costos_variables": 77362.08,
+      "costos_fijos": 35280.0,
+      "ebitda": 48528.92,
+      "depreciacion": 7000,
+      "ebit": 41528.92,
+      "impuestos": 10382.23,
+      "utilidad_neta": 31146.69,
+      "variacion_capital_trabajo": 1695.69,
+      "flujo_caja_libre": 36451.0
+    },
+    {
+      "anio": 4,
+      "ingresos": 182817.7,
+      "costos_variables": 87752.5,
+      "costos_fijos": 37044.0,
+      "ebitda": 58021.2,
+      "depreciacion": 7000,
+      "ebit": 51021.2,
+      "impuestos": 12755.3,
+      "utilidad_neta": 38265.9,
+      "variacion_capital_trabajo": 1948.2,
+      "flujo_caja_libre": 43317.7
+    },
+    {
+      "anio": 5,
+      "ingresos": 207734.99,
+      "costos_variables": 99712.8,
+      "costos_fijos": 38896.2,
+      "ebitda": 69125.99,
+      "depreciacion": 7000,
+      "ebit": 62125.99,
+      "impuestos": 15531.5,
+      "utilidad_neta": 46594.5,
+      "variacion_capital_trabajo": 2242.56,
+      "flujo_caja_libre": 63351.94
+    }
+  ],
+  "inversion_inicial_total": 80000,
+  "opciones_financiamiento": {
+    "opcion_a_credito_bancario": {
+      "wacc": {
+        "wacc": 0.0807,
+        "ke": 0.1041,
+        "kd_after_tax": 0.0701,
+        "peso_deuda": 0.6875,
+        "peso_patrimonio": 0.3125
+      },
+      "van": 64158.52,
+      "tir_pct": 29.4,
+      "periodo_recuperacion_anios": 2.93,
+      "periodo_recuperacion_descontado_anios": 3.33,
+      "relacion_beneficio_costo": 1.802,
+      "flujo_caja_libre_serie": [
+        -80000,
+        15520.0,
+        30580.0,
+        36451.0,
+        43317.7,
+        63351.94
+      ]
+    },
+    "opcion_b_capital_propio": {
+      "wacc": {
+        "wacc": 0.1041,
+        "ke": 0.1041,
+        "kd_after_tax": 0.0,
+        "peso_deuda": 0.0,
+        "peso_patrimonio": 1.0
+      },
+      "van": 53985.44,
+      "tir_pct": 29.4,
+      "periodo_recuperacion_anios": 2.93,
+      "periodo_recuperacion_descontado_anios": 3.47,
+      "relacion_beneficio_costo": 1.675,
+      "flujo_caja_libre_serie": [
+        -80000,
+        15520.0,
+        30580.0,
+        36451.0,
+        43317.7,
+        63351.94
+      ]
+    },
+    "opcion_c_mixta": {
+      "wacc": {
+        "wacc": 0.0907,
+        "ke": 0.1041,
+        "kd_after_tax": 0.0735,
+        "peso_deuda": 0.4375,
+        "peso_patrimonio": 0.5625
+      },
+      "van": 59678.75,
+      "tir_pct": 29.4,
+      "periodo_recuperacion_anios": 2.93,
+      "periodo_recuperacion_descontado_anios": 3.39,
+      "relacion_beneficio_costo": 1.746,
+      "flujo_caja_libre_serie": [
+        -80000,
+        15520.0,
+        30580.0,
+        36451.0,
+        43317.7,
+        63351.94
+      ]
+    }
+  },
+  "opcion_recomendada_preliminar": "opcion_a_credito_bancario",
+  "escenarios": {
+    "pesimista": {
+      "van": -1039.78,
+      "tir_pct": 7.69,
+      "flujo_neto_total": 105705.67
+    },
+    "base": {
+      "van": 64158.52,
+      "tir_pct": 29.4,
+      "flujo_neto_total": 189220.64
+    },
+    "optimista": {
+      "van": 130039.87,
+      "tir_pct": 48.42,
+      "flujo_neto_total": 273779.55
+    }
+  },
+  "sensibilidad_ventas": [
+    {
+      "variacion_pct": -15.0,
+      "van": 29065.91,
+      "tir_pct": 18.26,
+      "flujo_neto_total": 144057.77
+    },
+    {
+      "variacion_pct": -10.0,
+      "van": 40763.45,
+      "tir_pct": 22.09,
+      "flujo_neto_total": 159112.06
+    },
+    {
+      "variacion_pct": -5.0,
+      "van": 52460.99,
+      "tir_pct": 25.8,
+      "flujo_neto_total": 174166.36
+    },
+    {
+      "variacion_pct": 0,
+      "van": 64158.52,
+      "tir_pct": 29.4,
+      "flujo_neto_total": 189220.64
+    },
+    {
+      "variacion_pct": 5.0,
+      "van": 75856.04,
+      "tir_pct": 32.9,
+      "flujo_neto_total": 204274.92
+    },
+    {
+      "variacion_pct": 10.0,
+      "van": 87553.59,
+      "tir_pct": 36.32,
+      "flujo_neto_total": 219329.22
+    },
+    {
+      "variacion_pct": 15.0,
+      "van": 99251.12,
+      "tir_pct": 39.67,
+      "flujo_neto_total": 234383.51
+    }
+  ],
+  "sensibilidad_tipo_cambio_exportacion": [
+    {
+      "variacion_pct": -15.0,
+      "van": 52101.02,
+      "tir_pct": 25.74,
+      "flujo_neto_total": 173578.78
+    },
+    {
+      "variacion_pct": -10.0,
+      "van": 56120.19,
+      "tir_pct": 26.98,
+      "flujo_neto_total": 178792.74
+    },
+    {
+      "variacion_pct": -5.0,
+      "van": 60139.35,
+      "tir_pct": 28.19,
+      "flujo_neto_total": 184006.69
+    },
+    {
+      "variacion_pct": 0,
+      "van": 64158.52,
+      "tir_pct": 29.4,
+      "flujo_neto_total": 189220.64
+    },
+    {
+      "variacion_pct": 5.0,
+      "van": 68177.68,
+      "tir_pct": 30.59,
+      "flujo_neto_total": 194434.59
+    },
+    {
+      "variacion_pct": 10.0,
+      "van": 72196.84,
+      "tir_pct": 31.76,
+      "flujo_neto_total": 199648.54
+    }
+  ],
+  "punto_equilibrio_ingresos_anuales": 74800.38,
+  "pct_ingresos_exportacion_anio5": 0.3833,
+  "razones_financieras": {
+    "dupont": {
+      "margen_neto": 0.2243,
+      "rotacion_activos": 2.7334,
+      "multiplicador_capital": 1.7273,
+      "roe": 1.059,
+      "roa": 0.6131
+    },
+    "liquidez_endeudamiento": {
+      "razon_corriente": 2.23,
+      "endeudamiento_total": 0.3333,
+      "cobertura_intereses": 12.09
+    }
+  },
+  "valoracion": {
+    "flujo_caja_descontado": {
+      "van_flujos_explicitos": 144158.52,
+      "valor_terminal": 1287031.52,
+      "vp_valor_terminal": 873098.87,
+      "valor_empresa_dcf": 1017257.39
+    },
+    "multiplos_comparables": {
+      "ebitda_referencia": 63573.6,
+      "multiplo_ev_ebitda": 10.3,
+      "valor_empresa_multiplos": 654808.03
+    }
+  }
+}
